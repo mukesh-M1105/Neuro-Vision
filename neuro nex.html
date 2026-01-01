@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neuro Nex | AI Healthcare Solution</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --bg-dark: #0b0f1a;
+            --glass: rgba(255, 255, 255, 0.08);
+            --neon: #00f7ff;
+            --accent: #6affc9;
+            --text: #e8f1f8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #11183a, var(--bg-dark));
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        header h1 {
+            font-size: 3.2rem;
+            color: var(--neon);
+            text-shadow: 0 0 15px rgba(0,247,255,0.6);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 15px;
+            max-width: 700px;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .card {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            border-radius: 18px;
+            padding: 35px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255,255,255,0.12);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 30px rgba(0,247,255,0.2);
+        }
+
+        h2 {
+            color: var(--accent);
+            margin-bottom: 15px;
+            font-size: 2rem;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding-left: 25px;
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        ul li::before {
+            content: "➤";
+            position: absolute;
+            left: 0;
+            color: var(--neon);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #050814;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        footer p {
+            opacity: 0.8;
+        }
+
+        .glow {
+            color: var(--neon);
+            text-shadow: 0 0 10px rgba(0,247,255,0.6);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Slide 1 -->
+<header>
+    <div>
+        <h1>Neuro Nex</h1>
+        <p class="glow">
+            Improving Early Disease Detection and Patient Healthcare using AI
+        </p>
+        <p>
+            Offline • Secure • Intelligent Healthcare Solution
+        </p>    
+    </div>
+</header>
+
+<!-- Slide 2 -->
+<section>
+    <div class="card">
+        <h2>👥 Team Details</h2>
+        <p><strong>Team Name:</strong> Neuro Nex</p>
+        <p><strong>Team Leader:</strong> Mukesh M</p>
+          <p><strong>Team Members:</strong></p>
+        <ul>
+            <li>Selvamadhan K</li>
+            <li>Sabari Raja R</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Slide 3 -->
+<section>
+    <div class="card">
+        <h2>🚨 Problem Overview</h2>
+        <ul>
+            <li>Delay in disease detection increases health risks</li>
+            <li>Lack of medical experts in rural areas</li>
+            <li>Manual diagnosis is time-consuming</li>
+            <li>Poor doctor–patient communication</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Slide 4 -->
+<section>
+    <div class="card">
+        <h2>💡 Solution Overview</h2>
+        <ul>
+            <li>CNN-based disease detection from medical images</li>
+            <li>NLP-powered doctor–patient interaction</li>
+            <li>Offline functionality for remote areas</li>
+            <li>Consistent and reliable diagnosis</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Slide 5 -->
+<section>
+    <h2>✨ Why Neuro Nex?</h2>
+    <div class="grid">
+        <div class="card">
+            Works fully offline unlike cloud-dependent systems
+        </div>
+        <div class="card">
+            Clear affected / not affected results
+        </div>
+        <div class="card">
+            CNN + NLP integrated in one platform
+        </div>
+        <div class="card">
+            Desktop-based for privacy & speed
+        </div>
+    </div>
+</section>
+
+<!-- Slide 6 -->
+<section>
+    <div class="card">
+        <h2>🛠 Features</h2>
+        <ul>
+            <li>Medical image-based disease prediction</li>
+            <li>NLP-based symptom analysis</li>
+            <li>Secure patient record management</li>
+            <li>Emergency support module</li>
+            <li>Fast and lightweight AI processing</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Slide 7 -->
+<section>
+    <div class="card">
+        <h2>🔐 Privacy & Accessibility</h2>
+        <ul>
+            <li>Local data storage</li>
+            <li>No internet dependency</li>
+            <li>Ideal for rural healthcare centers</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Slide 8 -->
+<section>
+    <div class="card">
+        <h2>🧠 Google Technologies Used</h2>
+        <ul>
+            <li>TensorFlow & Keras – CNN model</li>
+            <li>Google Colab – Training & experimentation</li>
+            <li>Google Cloud – Future deployment</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Slide 9 -->
+<section>
+    <div class="card">
+        <h2>🚀 Future Enhancements</h2>
+        <ul>
+            <li>Support for more diseases</li>
+            <li>Advanced NLP contextual understanding</li>
+            <li>Cloud integration & real-time analytics</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Slide 10 -->
+<section>
+    <div class="card">
+        <h2>🔗 Project Links</h2>
+        <p>GitHub Repository: <em>Coming Soon</em></p>
+        <p>Demo Video: <em>Coming Soon</em></p>
+        <p>MVP Link: <em>Coming Soon</em></p>
+    </div>
+</section>
+
+<!-- Slide 11 & 12 -->
+<footer>
+    <p>© 2026 Neuro Nex</p>
+    <p class="glow">Thank You!</p>
+</footer>
+
+</body>
+</html>
